@@ -1,0 +1,28 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+
+    <test name="Valid Login Test">
+        <classes>
+            <class name="test.TC_01_Login">
+                <methods>
+                    <include name="verifyValidLogin"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Invalid Login Test">
+        <classes>
+            <class name="test.TC_01_Login">
+                <methods>
+                    <include name="verifyInValidLogin"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>
